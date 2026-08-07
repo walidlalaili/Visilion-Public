@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/visilion-logo.png" alt="Visilion" width="120" />
+  <img src="visilion-logo.png" alt="Visilion" width="120" />
 </p>
 
 <h1 align="center">Visilion</h1>
